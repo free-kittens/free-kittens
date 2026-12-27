@@ -26,7 +26,6 @@
   [1;37mdirigera-exporter                       [0m[0;35mpython  [0m[0;37mikea dirigera hub -> prometheus[0m
   [1;37mhuawei-b525-exporter                    [0m[0;35mgo      [0m[0;37mhuawei b525 router -> prometheus[0m
   [1;37myr-api-metrics                          [0m[0;35mpython  [0m[0;37myr.no weather -> prometheus[0m
-  [1;37mpromtail-syslog                         [0m[0;35mdocker  [0m[0;37mremote syslog -> grafana loki[0m
   [1;37mthelounge-theme-vt100                   [0m[0;35mcss     [0m[0;37mgreen & amber vt100 for the lounge[0m
   [1;37mthelounge-theme-better-solarized-dark   [0m[0;35mcss     [0m[0;37mbetter solarized dark for the lounge[0m
   [1;37msig                                     [0m[0;35mawk     [0m[0;37ma signature, in awk[0m
