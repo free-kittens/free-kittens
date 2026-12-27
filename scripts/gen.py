@@ -59,7 +59,6 @@ repos=[
 ("dirigera-exporter","python","ikea dirigera hub -> prometheus"),
 ("huawei-b525-exporter","go","huawei b525 router -> prometheus"),
 ("yr-api-metrics","python","yr.no weather -> prometheus"),
-("promtail-syslog","docker","remote syslog -> grafana loki"),
 ("thelounge-theme-vt100","css","green & amber vt100 for the lounge"),
 ("thelounge-theme-better-solarized-dark","css","better solarized dark for the lounge"),
 ("sig","awk","a signature, in awk"),
