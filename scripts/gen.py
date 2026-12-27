@@ -74,7 +74,7 @@ lines.append(center(mid2,mid1_vis))
 lines.append(center(bot,bot_vis))
 lines.append("")
 lines.append(c("0;34",rule))
-lines.append(row("HANDLE","panther","SINCE","2019"))
+lines.append(row("HANDLE","panther","SINCE","1992"))
 lines.append(row("WEB","mahoney.nu","STATUS","homelab / exporters / dns-as-code","0;35"))
 lines.append(c("0;34","══")+c("0;35","[ ")+c("1;35","RELEASES")+c("0;35"," ]")+c("0;34","═"*(96-14)))
 for n,l,d in repos:
