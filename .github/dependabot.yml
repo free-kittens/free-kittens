@@ -1,0 +1,14 @@
+# Keeps pinned actions up to date. Pull request titles follow Conventional
+# Commits, e.g. "ci(deps): bump actions/checkout".
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions:
+        patterns: ["*"]
