@@ -81,7 +81,7 @@ for n,l,d in repos:
     lines.append("  "+c("1;37",f"{n:<40}")+c("0;35",f"{l:<8}")+c("0;37",d))
 lines.append(c("0;34","══")+c("0;35","[ ")+c("1;35","GREETZ")+c("0;35"," ]")+c("0;34","═"*(96-12)))
 lines.append("")
-lines.append("  "+c("1;37","o11y unicorns")+c("0;35","  ┼  ")+c("1;37","parra crew")+c("0;35","  ┼  ")+c("1;37","ray's refugees"))
+lines.append("  "+c("1;37","o11y unicorns")+c("0;35","  ┼  ")+c("1;37","parra crew")+c("0;35","  ┼  ")+c("1;37","ray's refugees")+c("0;35","  ┼  ")+c("1;37","cdc countryclub"))
 lines.append("")
 lines.append(c("0;34","─"*96))
 foot_l="  free-kittens.nfo"; foot_r="sweden // purr // eof  "
